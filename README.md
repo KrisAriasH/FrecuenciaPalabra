@@ -37,9 +37,6 @@ java Main
 2. Compila todo el proyecto.
 3. Haz clic derecho en la clase `Main` → `void main(String[] args)`.
 
-### Opción C: con IntelliJ IDEA
-
-Abre la carpeta del proyecto (contiene `equipo05.iml`) directamente desde IntelliJ y ejecuta la clase `Main`.
 
 ##  Uso del programa
 
@@ -50,7 +47,7 @@ Abre la carpeta del proyecto (contiene `equipo05.iml`) directamente desde Intell
 ##  Estructura del proyecto
 
 ```
-equipo05-master/
+FrecuenciaPalabra/
 ├── Main.java              # Punto de entrada, abre la interfaz
 ├── Interfaz.java          # Ventana inicial para elegir el archivo
 ├── App.java                # Lógica para leer el archivo y contar palabras
